@@ -1,0 +1,45 @@
+# Data
+data/raw/
+data/processed/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+*.json
+
+# Model artifacts
+outputs/checkpoints/
+outputs/logs/
+*.pth
+*.pt
+*.onnx
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Env
+.env
+.venv/
+env/
+venv/
+
+# Experiment tracking
+wandb/
+mlruns/
+
+# OS
+.DS_Store
+Thumbs.db

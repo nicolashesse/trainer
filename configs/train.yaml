@@ -1,0 +1,26 @@
+model:
+  name: exercise_classifier
+  backbone: mediapipe  # or yolov8
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  train_split: 0.8
+  val_split: 0.1
+  test_split: 0.1
+  sequence_length: 30  # frames per exercise rep
+
+training:
+  epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  early_stopping_patience: 10
+
+inference:
+  confidence_threshold: 0.7
+  device: cpu  # or cuda
+
+output:
+  checkpoint_dir: outputs/checkpoints
+  log_dir: outputs/logs
